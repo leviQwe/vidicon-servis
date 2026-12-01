@@ -195,6 +195,9 @@ address strong { font-size: clamp(16px, 1.7vw, 22px); color: var(--ink); }
   .wrap { width: calc(100% - 48px); }
   .hero-grid { gap: 26px; }
   .hero h1 { font-size: clamp(2.6rem, 6.05vw, 3.75rem); }
+  .hero-copy > .actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; gap: 8px; max-width: 416px; }
+  .hero-copy > .actions .button { min-width: 0; gap: 5px; padding-inline: 8px; font-size: clamp(.8125rem, 3.25vw, .875rem); overflow-wrap: anywhere; }
+  .hero-copy > .actions .icon { width: 16px; height: 16px; }
   .facts { gap: 13px; }
   .nav-inner { gap: clamp(12px, 2.3vw, 35px); }
 }
@@ -258,8 +261,6 @@ address strong { font-size: clamp(16px, 1.7vw, 22px); color: var(--ink); }
   .header-main .brand strong { font-size: 14px; }
   .header-phone { font-size: 12px; }
   .button { padding-inline: 13px; }
-  .hero .actions { gap: 7px; }
-  .hero .actions .button { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
